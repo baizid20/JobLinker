@@ -1,0 +1,18 @@
+[
+  { "id" : 1,
+    "jobTitle": "Frontend Developer",
+    "jobDescription": "Responsible for developing user interfaces with React and Tailwind CSS.",
+    "img": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80"
+  },
+  { "id" : 2,
+    "jobTitle": "Backend Developer",
+    "jobDescription": "Builds APIs and manages server-side logic using Node.js and Express.",
+    "img": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80"
+  },
+  { "id" : 3,
+    "jobTitle": "UI/UX Designer",
+    "jobDescription": "Designs user-friendly interfaces and ensures a great user experience.",
+    "img": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=80"
+  }
+]
+
